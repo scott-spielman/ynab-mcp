@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(export PATH=\"/opt/homebrew/bin:/usr/local/bin:$PATH\")",
+      "Bash(npm --version)",
+      "Read(//Users/scottspielman/.nvm/versions/**)",
+      "Read(//Users/scottspielman/.volta/**)",
+      "Bash(mdfind -name node)",
+      "Read(//Users/scottspielman/**)",
+      "Read(//opt/homebrew/**)",
+      "Bash(command -v node)",
+      "Bash(command -v npm)",
+      "Bash(env)"
+    ]
+  }
+}
